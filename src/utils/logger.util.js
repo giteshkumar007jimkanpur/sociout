@@ -61,10 +61,9 @@ const logger = createLogger({
           dirname: logDir,
           filename: 'error-%DATE%.log',
           level: 'error',
-          maxFiles: '14d', // keep 14 days
+          maxFiles: '14d',
           zippedArchive: true,
         }),
-        // combined logs with rotation
         new DailyRotateFile({
           datePattern: 'YYYY-MM-DD',
           dirname: logDir,
